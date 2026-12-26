@@ -22,6 +22,8 @@ jobs:
       TZ: Europe/Berlin
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - run: python3 aktualisieren.py --max-meetings 30
       - run: python3 bauen.py
       - run: |
