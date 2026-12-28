@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T12:49+01:00",
- "reference_date": "2026-12-27",
+ "updated": "2026-12-28T15:18+01:00",
+ "reference_date": "2026-12-28",
  "calendar_url": "https://anwendungen.bielefeld.de/bi/si0046.asp?__canz=4&__cjahr=2026&__cmonat=11&__cselect=147456&__osidat=a&__osisb=a",
  "items": [
   {
@@ -1481,9 +1481,9 @@
    ]
   },
   {
-   "id": "8778-Ö 1.2",
+   "id": "8778-Ö 2.2",
    "title": "Nachtrag: 16.12.2026 Empfehlung des ACI zur Förderung einer Maßnahme des ZENTRUM TEMPUS e.V. aus dem Integrationsbudget",
-   "top": "Ö 1.2",
+   "top": "Ö 2.2",
    "date": "2026-12-17",
    "group": "Sozial- und Gesundheitsausschuss",
    "tags": [
@@ -1500,9 +1500,9 @@
    ]
   },
   {
-   "id": "8778-Ö 1.1",
+   "id": "8778-Ö 2.1",
    "title": "Verwendung von Restmitteln aus dem Integrationsbudget (Änderungsantrag der AfD-Fraktion vom 08.12.2026 zur Drucksache 2310/2025-2030)",
-   "top": "Ö 1.1",
+   "top": "Ö 2.1",
    "date": "2026-12-17",
    "group": "Sozial- und Gesundheitsausschuss",
    "tags": [
@@ -1523,9 +1523,9 @@
    ]
   },
   {
-   "id": "8778-Ö 1",
+   "id": "8778-Ö 2",
    "title": "Verwendung von Restmitteln aus dem Integrationsbudget",
-   "top": "Ö 1",
+   "top": "Ö 2",
    "date": "2026-12-17",
    "group": "Sozial- und Gesundheitsausschuss",
    "tags": [
@@ -1544,6 +1544,21 @@
      "url": "https://anwendungen.bielefeld.de/bi/getfile.asp?id=884783&type=do"
     }
    ]
+  },
+  {
+   "id": "8778-Ö 1",
+   "title": "Nachtrag: 17.12.2026 mündliche Mitteilung zum Quartiersmanagement Ummeln, Stieghorst und Heepen",
+   "top": "Ö 1",
+   "date": "2026-12-17",
+   "group": "Sozial- und Gesundheitsausschuss",
+   "tags": [
+    "Heepen & Altenhagen",
+    "Soziales"
+   ],
+   "status": "Tagesordnungspunkt",
+   "ref": "",
+   "url": "https://anwendungen.bielefeld.de/bi/si0057.asp?__ksinr=8778",
+   "docs": []
   },
   {
    "id": "8260-Ö 9",
