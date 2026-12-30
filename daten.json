@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T14:33+01:00",
- "reference_date": "2026-12-29",
+ "updated": "2026-12-30T13:52+01:00",
+ "reference_date": "2026-12-30",
  "calendar_url": "https://anwendungen.bielefeld.de/bi/si0046.asp?__canz=4&__cjahr=2026&__cmonat=11&__cselect=147456&__osidat=a&__osisb=a",
  "items": [
   {
@@ -6449,7 +6449,12 @@
    "status": "Tagesordnungspunkt",
    "ref": "",
    "url": "https://anwendungen.bielefeld.de/bi/si0057.asp?__ksinr=8483",
-   "docs": []
+   "docs": [
+    {
+     "label": "BKB 261125 Stand Klimaanpassung",
+     "url": "https://anwendungen.bielefeld.de/bi/getfile.asp?id=889525&type=do"
+    }
+   ]
   },
   {
    "id": "8483-Ö 13",
@@ -11717,7 +11722,7 @@
   }
  ],
  "errors": [],
- "checked": 30,
- "total_checked": 30,
+ "checked": 29,
+ "total_checked": 29,
  "note": "Öffentliche SessionNet-Tagesordnungen, automatisch kategorisiert. Keine vollständige PDF-Inhaltsanalyse."
 }
