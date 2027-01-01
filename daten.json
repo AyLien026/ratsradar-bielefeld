@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T14:07+01:00",
- "reference_date": "2026-12-31",
- "calendar_url": "https://anwendungen.bielefeld.de/bi/si0046.asp?__canz=4&__cjahr=2026&__cmonat=11&__cselect=147456&__osidat=a&__osisb=a",
+ "updated": "2027-01-01T14:40+01:00",
+ "reference_date": "2027-01-01",
+ "calendar_url": "https://anwendungen.bielefeld.de/bi/si0046.asp?__canz=4&__cjahr=2026&__cmonat=12&__cselect=147456&__osidat=a&__osisb=a",
  "items": [
   {
    "id": "8807-Ö 1",
@@ -11321,110 +11321,6 @@
  ],
  "meetings": [
   {
-   "date": "2026-11-03",
-   "group": "Sozial- und Gesundheitsausschuss",
-   "category": "Soziales",
-   "url": "https://anwendungen.bielefeld.de/bi/si0057.asp?__ksinr=8446",
-   "details": "17:00-20:15 Uhr Bielefeld, Rochdale-Raum, 2. OG, Altes Rathaus",
-   "published": true
-  },
-  {
-   "date": "2026-11-03",
-   "group": "Kinder- und Jugendrat",
-   "category": "Kinder & Jugend",
-   "url": "https://anwendungen.bielefeld.de/bi/si0057.asp?__ksinr=8528",
-   "details": "17:00 Uhr Bielefeld, Nowgorod-Raum, EG, Altes Rathaus",
-   "published": true
-  },
-  {
-   "date": "2026-11-04",
-   "group": "Jugendhilfeausschuss",
-   "category": "Kita & Familie",
-   "url": "https://anwendungen.bielefeld.de/bi/si0057.asp?__ksinr=8392",
-   "details": "16:00-19:00 Uhr Bielefeld, Nowgorod-Raum, EG, Altes Rathaus",
-   "published": true
-  },
-  {
-   "date": "2026-11-10",
-   "group": "Betriebsausschuss Immobilienservicebetrieb",
-   "category": "Stadtentwicklung",
-   "url": "https://anwendungen.bielefeld.de/bi/si0057.asp?__ksinr=8395",
-   "details": "15:00-15:27 Uhr Bielefeld, Else-Zimmermann-Saal, Technisches Rathaus",
-   "published": true
-  },
-  {
-   "date": "2026-11-10",
-   "group": "Stadtentwicklungsausschuss",
-   "category": "Stadtentwicklung",
-   "url": "https://anwendungen.bielefeld.de/bi/si0057.asp?__ksinr=8425",
-   "details": "17:00-19:50 Uhr Bielefeld, Else-Zimmermann-Saal, Technisches Rathaus",
-   "published": true
-  },
-  {
-   "date": "2026-11-11",
-   "group": "Ausschuss für Umwelt und Klimaschutz",
-   "category": "Umwelt & Energie",
-   "url": "https://anwendungen.bielefeld.de/bi/si0057.asp?__ksinr=8424",
-   "details": "17:00-18:50 Uhr Bielefeld, Rochdale-Raum, 2. OG, Altes Rathaus",
-   "published": true
-  },
-  {
-   "date": "2026-11-17",
-   "group": "Finanz- und Personalausschuss",
-   "category": "Rat & Finanzen",
-   "url": "https://anwendungen.bielefeld.de/bi/si0057.asp?__ksinr=8433",
-   "details": "17:00-18:05 Uhr Bielefeld, Rochdale-Raum, 2. OG, Altes Rathaus",
-   "published": true
-  },
-  {
-   "date": "2026-11-19",
-   "group": "Rat der Stadt Bielefeld",
-   "category": "Rat & Finanzen",
-   "url": "https://anwendungen.bielefeld.de/bi/si0057.asp?__ksinr=8257",
-   "details": "17:00-21:30 Uhr Bielefeld, Ratssaal, Neues Rathaus",
-   "published": true
-  },
-  {
-   "date": "2026-11-24",
-   "group": "Schul- u. Sportausschuss",
-   "category": "Schule & Sport",
-   "url": "https://anwendungen.bielefeld.de/bi/si0057.asp?__ksinr=8434",
-   "details": "17:00-18:50 Uhr Bielefeld, Rochdale-Raum, 2. OG, Altes Rathaus",
-   "published": true
-  },
-  {
-   "date": "2026-11-24",
-   "group": "Ausschuss für Umwelt und Klimaschutz",
-   "category": "Umwelt & Energie",
-   "url": "https://anwendungen.bielefeld.de/bi/si0057.asp?__ksinr=8764",
-   "details": "17:00-17:28 Uhr Bielefeld, Ratssaal, Neues Rathaus",
-   "published": true
-  },
-  {
-   "date": "2026-11-25",
-   "group": "Jugendhilfeausschuss",
-   "category": "Kita & Familie",
-   "url": "https://anwendungen.bielefeld.de/bi/si0057.asp?__ksinr=8396",
-   "details": "16:00-18:05 Uhr Bielefeld, Nowgorod-Raum, EG, Altes Rathaus",
-   "published": true
-  },
-  {
-   "date": "2026-11-25",
-   "group": "Bielefelder Klimabeirat",
-   "category": "Umwelt & Energie",
-   "url": "https://anwendungen.bielefeld.de/bi/si0057.asp?__ksinr=8483",
-   "details": "17:00-19:15 Uhr Bielefeld, Else-Zimmermann-Saal, Technisches Rathaus",
-   "published": true
-  },
-  {
-   "date": "2026-11-26",
-   "group": "Bezirksvertretung Heepen",
-   "category": "Heepen & Altenhagen",
-   "url": "https://anwendungen.bielefeld.de/bi/si0057.asp?__ksinr=8268",
-   "details": "18:00-19:30 Uhr Bielefeld, Mensa des Schulzentrums Heepen, Alter Postweg 33, 33719 Bielefeld",
-   "published": true
-  },
-  {
    "date": "2026-12-02",
    "group": "Beirat für Behindertenfragen",
    "category": "Inklusion",
@@ -11719,10 +11615,66 @@
    "url": null,
    "details": "17:00 Uhr Bielefeld, Rochdale-Raum, 2. OG, Altes Rathaus",
    "published": false
+  },
+  {
+   "date": "2027-03-02",
+   "group": "Betriebsausschuss Immobilienservicebetrieb",
+   "category": "Stadtentwicklung",
+   "url": null,
+   "details": "15:00 Uhr Bielefeld, Else-Zimmermann-Saal, Technisches Rathaus",
+   "published": false
+  },
+  {
+   "date": "2027-03-02",
+   "group": "Stadtentwicklungsausschuss",
+   "category": "Stadtentwicklung",
+   "url": null,
+   "details": "17:00 Uhr Bielefeld, Else-Zimmermann-Saal, Technisches Rathaus",
+   "published": false
+  },
+  {
+   "date": "2027-03-03",
+   "group": "Jugendhilfeausschuss",
+   "category": "Kita & Familie",
+   "url": null,
+   "details": "16:00 Uhr Bielefeld, Nowgorod-Raum, EG, Altes Rathaus",
+   "published": false
+  },
+  {
+   "date": "2027-03-09",
+   "group": "Finanz- und Personalausschuss",
+   "category": "Rat & Finanzen",
+   "url": null,
+   "details": "17:00 Uhr Bielefeld, Rochdale-Raum, 2. OG, Altes Rathaus",
+   "published": false
+  },
+  {
+   "date": "2027-03-09",
+   "group": "Kinder- und Jugendrat",
+   "category": "Kinder & Jugend",
+   "url": null,
+   "details": "17:00 Uhr Bielefeld, Nowgorod-Raum, EG, Altes Rathaus",
+   "published": false
+  },
+  {
+   "date": "2027-03-11",
+   "group": "Rat der Stadt Bielefeld",
+   "category": "Rat & Finanzen",
+   "url": null,
+   "details": "17:00 Uhr Bielefeld, Ratssaal, Neues Rathaus",
+   "published": false
+  },
+  {
+   "date": "2027-03-16",
+   "group": "Schul- u. Sportausschuss",
+   "category": "Schule & Sport",
+   "url": null,
+   "details": "17:00 Uhr Bielefeld, Rochdale-Raum, 2. OG, Altes Rathaus",
+   "published": false
   }
  ],
  "errors": [],
- "checked": 29,
- "total_checked": 29,
+ "checked": 19,
+ "total_checked": 19,
  "note": "Öffentliche SessionNet-Tagesordnungen, automatisch kategorisiert. Keine vollständige PDF-Inhaltsanalyse."
 }
